@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ted Thomas Panels - Data Visualization</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+        .header p {
+            margin: 5px 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .panel-section {
+            background-color: white;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .panel-header {
+            background-color: #34495e;
+            color: white;
+            padding: 15px 20px;
+            border-bottom: 3px solid #3498db;
+        }
+        .panel-header h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+        .panel-info {
+            padding: 15px 20px;
+            background-color: #ecf0f1;
+            border-bottom: 1px solid #bdc3c7;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .info-item {
+            font-size: 13px;
+        }
+        .info-label {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 3px;
+        }
+        .info-value {
+            color: #555;
+        }
+        .panel-description {
+            padding: 15px 20px;
+            background-color: #f9f9f9;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 13px;
+            border-bottom: 2px solid #2980b9;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 13px;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        tr:nth-child(even) {
+            background-color: #fafafa;
+        }
+        .weight-badge {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .awareness-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .awareness-most_aware {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .awareness-product_aware {
+            background-color: #fff3cd;
+            color: #856404;
+        }
+        .awareness-problem_aware {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        .source-files {
+            font-size: 12px;
+            color: #666;
+            margin-top: 10px;
+        }
+        .source-files strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+        .source-files ul {
+            margin: 5px 0;
+            padding-left: 20px;
+        }
+        .source-files li {
+            margin: 3px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Ted Thomas Panels Data</h1>
+        <p><strong>Brand:</strong> Ted Thomas (tedthomas.com) — real estate &amp; tax lien investing education</p>
+        <p><strong>Generated:</strong> 2026-03-12</p>
+        <p><strong>Note:</strong> All cohort=pending. b2c_categories empty. Demographics derived from enrichment fields (age_range, gender, income_range, homeowner, personal_state). All panels are cross-file combinations — no single-file sub-segments.</p>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Coaching × Workshop</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-coaching-workshop</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">9,130</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> Ideal customer archetype: people who attended the 1-day workshop and upgraded to coaching. Blends the workshop attendee base (8,927) with the coaching buyer profile (203). Highest-value conversion arc.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Robert Chambers</strong></td>
+                    <td>67</td>
+                    <td>Male</td>
+                    <td>Tampa, FL</td>
+                    <td>$83,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Retirement income must grow — fixed income not keeping up with inflation</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">14</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Linda Forsythe</strong></td>
+                    <td>62</td>
+                    <td>Female</td>
+                    <td>Sacramento, CA</td>
+                    <td>$71,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Three years from retirement; needs passive income strategy before she stops working</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">13</span></td>
+                </tr>
+                <tr>
+                    <td><strong>James Whitfield</strong></td>
+                    <td>58</td>
+                    <td>Male</td>
+                    <td>Austin, TX</td>
+                    <td>$96,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Wants to replace 20% of income with passive before turning 62</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Susan Barkley</strong></td>
+                    <td>57</td>
+                    <td>Female</td>
+                    <td>Atlanta, GA</td>
+                    <td>$67,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Husband retiring next year — needs to show a concrete income plan</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Gerald Hunt</strong></td>
+                    <td>74</td>
+                    <td>Male</td>
+                    <td>Charlotte, NC</td>
+                    <td>$112,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Wants a low-maintenance asset class that doesn&#x27;t require active management</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Thomas Nguyen</strong></td>
+                    <td>61</td>
+                    <td>Male</td>
+                    <td>San Jose, CA</td>
+                    <td>$79,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Planning to retire at 65; needs to build tax lien portfolio in next 4 years</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Patricia Drummond</strong></td>
+                    <td>69</td>
+                    <td>Female</td>
+                    <td>Buffalo, NY</td>
+                    <td>$44,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Medical expenses increasing; needs supplemental income stream</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Dennis Krueger</strong></td>
+                    <td>54</td>
+                    <td>Male</td>
+                    <td>Hartford, CT</td>
+                    <td>$128,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Wants to diversify away from market-correlated assets before 2028 election uncertainty</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Carol Simmons</strong></td>
+                    <td>65</td>
+                    <td>Female</td>
+                    <td>Pittsburgh, PA</td>
+                    <td>$57,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Retiring fully this year — needs income replacement before last paycheck</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">6</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Raymond Torres</strong></td>
+                    <td>63</td>
+                    <td>Male</td>
+                    <td>Orlando, FL</td>
+                    <td>$37,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Social security alone won&#x27;t be enough — has 4 years to build something</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">5</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Barbara Finch *(mismatch)*</strong></td>
+                    <td>71</td>
+                    <td>Female</td>
+                    <td>Rochester, NY</td>
+                    <td>$21,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>Wants to leave something for grandchildren — legacy motivation more than income</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">4</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Jason Park</strong></td>
+                    <td>38</td>
+                    <td>Male</td>
+                    <td>Chicago, IL</td>
+                    <td>$54,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — 30 years from retirement; this isn&#x27;t on his radar</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Coaching buyers with product order total_export_8e4d57da_enriched.csv</li>
+                <li>1-day workshop Ticket buyers_customer_entities_b217247b.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Coaching × Retire Rich</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-coaching-retirerich</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">2,002</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> The upgrade gap panel. People who bought the Retire Rich core product — some upgraded to coaching, most didn&#x27;t. Shows who crosses the line and why. Coaching file (203) skews older and higher income than Retire Rich (1,799) which skews younger with wider income spread.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>William Hartley</strong></td>
+                    <td>71</td>
+                    <td>Male</td>
+                    <td>Fort Lauderdale, FL</td>
+                    <td>$88,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Fully retired; wants cash flow from tax liens without tenant calls</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">14</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Donna Prescott</strong></td>
+                    <td>63</td>
+                    <td>Female</td>
+                    <td>Pasadena, CA</td>
+                    <td>$73,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Two years to retirement; wants a proven income vehicle</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Gary Stafford</strong></td>
+                    <td>56</td>
+                    <td>Male</td>
+                    <td>Houston, TX</td>
+                    <td>$61,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought Retire Rich 4 months ago; on module 3; evaluating coaching before next auction season</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Helen Burns</strong></td>
+                    <td>58</td>
+                    <td>Female</td>
+                    <td>Queens, NY</td>
+                    <td>$54,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought Retire Rich; reading it; hasn&#x27;t decided on coaching yet</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Charles Dupont</strong></td>
+                    <td>68</td>
+                    <td>Male</td>
+                    <td>Savannah, GA</td>
+                    <td>$47,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought Retire Rich; wants to try one deal before the year is out</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Irene Walsh</strong></td>
+                    <td>74</td>
+                    <td>Female</td>
+                    <td>Boca Raton, FL</td>
+                    <td>$95,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Estate planning focus — wants to build a tax lien portfolio to leave to children</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Stanley Yee</strong></td>
+                    <td>44</td>
+                    <td>Male</td>
+                    <td>Los Angeles, CA</td>
+                    <td>$66,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Bought Retire Rich 9 months ago; busy with work; module 2 is as far as he&#x27;s gotten</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Maxine Fowler</strong></td>
+                    <td>67</td>
+                    <td>Female</td>
+                    <td>San Antonio, TX</td>
+                    <td>$31,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Very real urgency — income doesn&#x27;t cover expenses; tax liens feel like a lifeline</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Bruce Coleman</strong></td>
+                    <td>61</td>
+                    <td>Male</td>
+                    <td>Manhattan, NY</td>
+                    <td>$105,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Planning retirement exit in 4 years; wants income vehicle that doesn&#x27;t require stock market exposure</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Walter Simms</strong></td>
+                    <td>55</td>
+                    <td>Male</td>
+                    <td>Augusta, GA</td>
+                    <td>$48,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Trying to start before 60 — knows he&#x27;s behind and wants to catch up</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">6</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Norma Cahill *(mismatch)*</strong></td>
+                    <td>62</td>
+                    <td>Female</td>
+                    <td>Jacksonville, FL</td>
+                    <td>$22,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>High — single income, no assets, wants any additional income stream</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">4</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Kyle Jennings</strong></td>
+                    <td>32</td>
+                    <td>Male</td>
+                    <td>Chicago, IL</td>
+                    <td>$49,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — wrong life stage for this offer</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Coaching buyers with product order total_export_8e4d57da_enriched.csv</li>
+                <li>Retire Rich buyers (no coaching) - Retire Rich buyers (no coaching)_enriched.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Retire Rich × Workshop</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-retirerich-workshop</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">10,726</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> Mid-funnel converted buyers: attended the 1-day workshop AND bought the core Retire Rich product. This panel shows the path from live event validation to product purchase. Retire Rich (1,799) skews younger; Workshop (8,927) is the biggest file. Both ~52-53% M.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Frank Carney</strong></td>
+                    <td>57</td>
+                    <td>Male</td>
+                    <td>Tampa, FL</td>
+                    <td>$62,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought Retire Rich at the workshop — immediate same-day conversion</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">14</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Julie Morton</strong></td>
+                    <td>61</td>
+                    <td>Female</td>
+                    <td>San Diego, CA</td>
+                    <td>$74,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Market softening — transaction income is down; needs an uncorrelated income stream</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">13</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Harold Jennings</strong></td>
+                    <td>65</td>
+                    <td>Male</td>
+                    <td>Dallas, TX</td>
+                    <td>$48,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Attended workshop 6 months ago; bought Retire Rich; working through it</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Nancy Gallagher</strong></td>
+                    <td>55</td>
+                    <td>Female</td>
+                    <td>Newark, NJ</td>
+                    <td>$58,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Coworker at the hospital told her about the workshop — bought Retire Rich the same day</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Victor Reyes</strong></td>
+                    <td>53</td>
+                    <td>Male</td>
+                    <td>Atlanta, GA</td>
+                    <td>$83,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Attended two workshops; bought Retire Rich after second one; now evaluating coaching</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Sharon Kline</strong></td>
+                    <td>68</td>
+                    <td>Female</td>
+                    <td>Raleigh, NC</td>
+                    <td>$37,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Fixed income not keeping up; wants supplemental income before health becomes a concern</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Alan Marsh</strong></td>
+                    <td>46</td>
+                    <td>Male</td>
+                    <td>Philadelphia, PA</td>
+                    <td>$51,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Mid-career; wants to build a real estate portfolio before 55</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Phyllis Owens</strong></td>
+                    <td>72</td>
+                    <td>Female</td>
+                    <td>Decatur, IL</td>
+                    <td>$24,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Attended workshop for free through a senior center partnership</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Timothy Ross</strong></td>
+                    <td>59</td>
+                    <td>Male</td>
+                    <td>Oakland, CA</td>
+                    <td>$91,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Approaching 60; wants to demonstrate a track record in tax liens before recommending to clients</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Robin Chen</strong></td>
+                    <td>42</td>
+                    <td>Female</td>
+                    <td>Miami, FL</td>
+                    <td>$67,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Wants to FIRE by 50; tax liens as a cash flow vehicle are part of the plan</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">5</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Melvin Tate *(mismatch)*</strong></td>
+                    <td>64</td>
+                    <td>Male</td>
+                    <td>Lubbock, TX</td>
+                    <td>$32,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>Needs something working before Social Security kicks in — can&#x27;t wait for retirement to start investing</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">4</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Emily Stanton</strong></td>
+                    <td>29</td>
+                    <td>Female</td>
+                    <td>Brooklyn, NY</td>
+                    <td>$44,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — 35+ years from retirement; tax lien investing is not relevant to her stage</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Retire Rich buyers (no coaching) - Retire Rich buyers (no coaching)_enriched.csv</li>
+                <li>1-day workshop Ticket buyers_customer_entities_b217247b.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Lee Phillips × Coaching</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-leephillips-coaching</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">707</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> Cross-brand buyers who went all the way to coaching. Lee Phillips buyers (504) are the most male-skewed (61.2%) and oldest (65+ dominant) file. Combined with coaching buyers (203), this panel represents the partner-product-to-coaching pipeline. Older, more conservative, legally-minded buyers.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Edward Sutton</strong></td>
+                    <td>72</td>
+                    <td>Male</td>
+                    <td>Los Angeles, CA</td>
+                    <td>$91,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Estate planning focus — building assets for his children</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">14</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Margaret Hale</strong></td>
+                    <td>67</td>
+                    <td>Female</td>
+                    <td>Orlando, FL</td>
+                    <td>$63,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Bought LP product, then enrolled in Ted Thomas coaching 3 months later</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Arnold Peabody</strong></td>
+                    <td>69</td>
+                    <td>Male</td>
+                    <td>Houston, TX</td>
+                    <td>$78,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Bought LP, did one tax lien deal using the LP system, then enrolled in coaching to scale</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Ruth Kimball</strong></td>
+                    <td>58</td>
+                    <td>Female</td>
+                    <td>Atlanta, GA</td>
+                    <td>$55,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought LP product, working through it; coaching email sequence is compelling but expensive</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Howard Stein</strong></td>
+                    <td>74</td>
+                    <td>Male</td>
+                    <td>Manhattan, NY</td>
+                    <td>$115,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Estate planning; tax liens for his grandchildren&#x27;s trust</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Claude Petersen</strong></td>
+                    <td>61</td>
+                    <td>Male</td>
+                    <td>Charlotte, NC</td>
+                    <td>$84,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought LP for asset protection; now evaluating Ted Thomas coaching for deal execution</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Vera Sampson</strong></td>
+                    <td>71</td>
+                    <td>Female</td>
+                    <td>Riverside, CA</td>
+                    <td>$42,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Wants to build income before her own health changes make managing investments harder</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Louis Grant</strong></td>
+                    <td>55</td>
+                    <td>Male</td>
+                    <td>Hartford, CT</td>
+                    <td>$97,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Bought LP and Ted Thomas coaching in the same week — rapid decision maker</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Shirley Blackwood</strong></td>
+                    <td>65</td>
+                    <td>Female</td>
+                    <td>Gainesville, FL</td>
+                    <td>$31,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Wants something going before health becomes an issue</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Randolph Drake</strong></td>
+                    <td>48</td>
+                    <td>Male</td>
+                    <td>San Antonio, TX</td>
+                    <td>$61,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Wants to diversify business income into a passive vehicle</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">6</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Doris Langley *(mismatch)*</strong></td>
+                    <td>79</td>
+                    <td>Female</td>
+                    <td>Columbus, OH</td>
+                    <td>$18,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>Son is worried about her finances; he thought LP would help</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">4</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Brandon Kim</strong></td>
+                    <td>35</td>
+                    <td>Male</td>
+                    <td>Chicago, IL</td>
+                    <td>$58,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — downloaded LP PDF from a Reddit thread out of curiosity</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Lee Phillips product buyers - Lee Phillips product buyers_enriched.csv</li>
+                <li>Coaching buyers with product order total_export_8e4d57da_enriched.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Optins × Prospects</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-optins-prospects</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">10,661</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> The conversion trigger panel: what separates people who signed up for free content (8,904 optins) from those who paid something small (1,757 prospects)? Both demographically similar — 53-54% M, 55-64 peak, $20-44k income dominant, 60-61% homeowner. The difference is behavioral, not demographic.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Dorothy Lawson</strong></td>
+                    <td>58</td>
+                    <td>Female</td>
+                    <td>Jacksonville, FL</td>
+                    <td>$38,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Husband laid off last year; household income dropped — needs a plan B</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">13</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Carl Henderson</strong></td>
+                    <td>62</td>
+                    <td>Male</td>
+                    <td>San Diego, CA</td>
+                    <td>$52,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>3 years to full retirement; needs income that replaces consulting billings</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Evelyn Marsh</strong></td>
+                    <td>55</td>
+                    <td>Female</td>
+                    <td>Dallas, TX</td>
+                    <td>$44,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Signed up for the optin 8 months ago and hasn&#x27;t done anything since</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>George Perkins</strong></td>
+                    <td>67</td>
+                    <td>Male</td>
+                    <td>Brooklyn, NY</td>
+                    <td>$29,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Very real — $29k income in NYC is survival mode, not investing mode</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Sandra Bloom</strong></td>
+                    <td>49</td>
+                    <td>Female</td>
+                    <td>Marietta, GA</td>
+                    <td>$61,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Bought a prospects ticket after a free webinar; assessing the paid funnel</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Kenneth Shaw</strong></td>
+                    <td>73</td>
+                    <td>Male</td>
+                    <td>Greensboro, NC</td>
+                    <td>$34,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Enrolled in optin because his son told him to; opened 2 emails; forgot about it</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Lorraine Patel</strong></td>
+                    <td>61</td>
+                    <td>Female</td>
+                    <td>Pittsburgh, PA</td>
+                    <td>$47,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Husband&#x27;s retirement reduced household income; bought prospects ticket after second webinar</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Eugene Barker</strong></td>
+                    <td>57</td>
+                    <td>Male</td>
+                    <td>Chicago, IL</td>
+                    <td>$68,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Kids are college-aged; 401k contributions are stable but not enough for retirement vision</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Gladys Freeman</strong></td>
+                    <td>70</td>
+                    <td>Female</td>
+                    <td>Clearwater, FL</td>
+                    <td>$21,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Signed up for optin hoping to find any income solution</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Nathan Cross</strong></td>
+                    <td>52</td>
+                    <td>Male</td>
+                    <td>Irvine, CA</td>
+                    <td>$79,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Bought prospects ticket; doing financial modeling of tax lien returns vs his current portfolio</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Harriet Simmons</strong></td>
+                    <td>64</td>
+                    <td>Female</td>
+                    <td>Waco, TX</td>
+                    <td>$17,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>Chronic financial stress; not specific to tax liens</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">4</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Devin Chang</strong></td>
+                    <td>27</td>
+                    <td>Male</td>
+                    <td>New York, NY</td>
+                    <td>$41,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — retirement is abstract; tax lien investing is irrelevant to his life stage</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>All optins that did not buy anything - All optins that did not buy anything_enriched.csv</li>
+                <li>Prospects and ticket buyers - Prospects and ticket buyers_enriched.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Optins × Workshop</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-optins-workshop</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">17,831</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> The paid conversion barrier panel. Largest combined file (17,831). Who crosses from free content (8,904 optins) to paying for a live workshop (8,927)? Demographics are nearly identical — the difference is the trigger event that moves someone from email subscriber to workshop buyer.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Arthur Robinson</strong></td>
+                    <td>60</td>
+                    <td>Male</td>
+                    <td>Miami, FL</td>
+                    <td>$55,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Signed up for optin for 4 months; bought workshop ticket after a personal finance crisis pushed him to act</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">13</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Carolyn Jensen</strong></td>
+                    <td>65</td>
+                    <td>Female</td>
+                    <td>Fresno, CA</td>
+                    <td>$43,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Attended workshop when it came to Fresno — didn&#x27;t want to miss a local date</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Edwin Hawkins</strong></td>
+                    <td>57</td>
+                    <td>Male</td>
+                    <td>Austin, TX</td>
+                    <td>$71,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Bought workshop ticket after a free webinar where Ted showed real county auction results</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Mildred Gomez</strong></td>
+                    <td>70</td>
+                    <td>Female</td>
+                    <td>Queens, NY</td>
+                    <td>$28,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Daughter bought her a workshop ticket as a birthday gift</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Perry Burke</strong></td>
+                    <td>64</td>
+                    <td>Male</td>
+                    <td>Savannah, GA</td>
+                    <td>$47,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Workshop resonated with his discipline mindset — bought Retire Rich at the back table</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Vivian Holcomb</strong></td>
+                    <td>56</td>
+                    <td>Female</td>
+                    <td>Charlotte, NC</td>
+                    <td>$62,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought workshop ticket after seeing a colleague post about attending</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Herbert Doyle</strong></td>
+                    <td>72</td>
+                    <td>Male</td>
+                    <td>Allentown, PA</td>
+                    <td>$35,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Bought workshop ticket after his wife passed away — wanted something to keep him busy and productive</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Sheila Watts</strong></td>
+                    <td>61</td>
+                    <td>Female</td>
+                    <td>Springfield, IL</td>
+                    <td>$51,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Bought workshop ticket after 3 webinars — she needed to be asked multiple times</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Clifford Lane</strong></td>
+                    <td>53</td>
+                    <td>Male</td>
+                    <td>Sacramento, CA</td>
+                    <td>$84,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought workshop ticket after business partner mentioned Ted Thomas</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Rosa Nguyen</strong></td>
+                    <td>67</td>
+                    <td>Female</td>
+                    <td>Fort Lauderdale, FL</td>
+                    <td>$22,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Very real — income barely covers rent; workshop ticket was a hope purchase</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Murray Fisk *(mismatch)*</strong></td>
+                    <td>45</td>
+                    <td>Male</td>
+                    <td>San Antonio, TX</td>
+                    <td>$48,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — signed up to win a gift card raffle at a county fair booth</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">5</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Brittany Moore</strong></td>
+                    <td>33</td>
+                    <td>Female</td>
+                    <td>New York, NY</td>
+                    <td>$38,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — 30+ years from retirement; tax liens are completely irrelevant</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>All optins that did not buy anything - All optins that did not buy anything_enriched.csv</li>
+                <li>1-day workshop Ticket buyers_customer_entities_b217247b.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Lee Phillips × Retire Rich</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-leephillips-retirerich</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">2,303</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> Multi-product buyers: highest engagement with the Ted Thomas ecosystem short of coaching. LP (504, 61.2%M, 65+ dominant) and Retire Rich (1,799, 52.9%M, 55-64 dominant) combined yield a ~57%M panel that spans two different product motivations — legal asset protection (LP) and active income generation (RR).
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Frederick Coleman</strong></td>
+                    <td>68</td>
+                    <td>Male</td>
+                    <td>San Jose, CA</td>
+                    <td>$76,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Built LP legal structures, now implementing Retire Rich for the deal flow</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">14</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Agnes Horton</strong></td>
+                    <td>61</td>
+                    <td>Female</td>
+                    <td>Jacksonville, FL</td>
+                    <td>$58,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Both products actively in use; coaching is the logical next step</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Theodore Marsh</strong></td>
+                    <td>74</td>
+                    <td>Male</td>
+                    <td>Phoenix, AZ</td>
+                    <td>$52,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Owns both products; price-sensitive; coaching is not in budget</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Pearl Gibson</strong></td>
+                    <td>66</td>
+                    <td>Female</td>
+                    <td>Atlanta, GA</td>
+                    <td>$81,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Bought LP and RR in the same month; actively evaluating coaching</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Reginald Owens</strong></td>
+                    <td>57</td>
+                    <td>Male</td>
+                    <td>Memphis, TN</td>
+                    <td>$65,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Building toward retirement; wants to have RR income flowing before leaving his job</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Violet Sutherland</strong></td>
+                    <td>71</td>
+                    <td>Female</td>
+                    <td>Greensboro, NC</td>
+                    <td>$32,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Both products acquired; working through them slowly on fixed income</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Barnett Russell</strong></td>
+                    <td>63</td>
+                    <td>Male</td>
+                    <td>Newport Beach, CA</td>
+                    <td>$93,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Bought LP and RR within 60 days; actively evaluating coaching to build a personal track record</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Louise Chandler</strong></td>
+                    <td>55</td>
+                    <td>Female</td>
+                    <td>Cleveland, OH</td>
+                    <td>$47,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought RR six months after LP; connecting the two systems in her implementation plan</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Alvin Greenberg</strong></td>
+                    <td>79</td>
+                    <td>Male</td>
+                    <td>Boca Raton, FL</td>
+                    <td>$38,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Wants to set up one tax lien deal this year as proof of concept for his grandchildren</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Floyd Hammond</strong></td>
+                    <td>52</td>
+                    <td>Male</td>
+                    <td>Denver, CO</td>
+                    <td>$72,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Bought RR; LP was recommended by the same colleague who recommended RR</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">6</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Beatrice Sloan *(mismatch)*</strong></td>
+                    <td>64</td>
+                    <td>Female</td>
+                    <td>Albany, NY</td>
+                    <td>$16,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>High financial anxiety; both products feel overwhelming to implement alone</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">5</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Taylor Webb</strong></td>
+                    <td>31</td>
+                    <td>Male</td>
+                    <td>Chicago, IL</td>
+                    <td>$46,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — 35 years from retirement; tax liens are irrelevant</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Lee Phillips product buyers - Lee Phillips product buyers_enriched.csv</li>
+                <li>Retire Rich buyers (no coaching) - Retire Rich buyers (no coaching)_enriched.csv</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="panel-section">
+        <div class="panel-header">
+            <h2>Ted Thomas — Full Buyer Spectrum</h2>
+        </div>
+        <div class="panel-info">
+            <div class="info-item">
+                <div class="info-label">Panel ID</div>
+                <div class="info-value">panel-tt-full-buyer</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Total Records</div>
+                <div class="info-value">13,190</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Vertical</div>
+                <div class="info-value">real_estate_education</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Conversion Type</div>
+                <div class="info-value">consultation</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">Personas</div>
+                <div class="info-value">12</div>
+            </div>
+        </div>
+        <div class="panel-description">
+            <strong>Description:</strong> All 5 paid files combined (13,190 records), excluding pure optins. Represents the complete range of Ted Thomas buyers from warm prospects through coaching enrollment. Blended gender ~53%M. Each persona maps to a different point on the buyer journey and a different product touchpoint.
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Income</th>
+                    <th>Awareness</th>
+                    <th>Urgency</th>
+                    <th>Skepticism</th>
+                    <th>Weight</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Russell Grant</strong></td>
+                    <td>63</td>
+                    <td>Male</td>
+                    <td>Fort Lauderdale, FL</td>
+                    <td>$82,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Coaching buyer; fully committed; building a tax lien portfolio actively</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">13</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Beatrice Kim</strong></td>
+                    <td>59</td>
+                    <td>Female</td>
+                    <td>Sacramento, CA</td>
+                    <td>$65,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>Workshop + Retire Rich + coaching — fast sequential buyer</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">12</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Harlan Stokes</strong></td>
+                    <td>55</td>
+                    <td>Male</td>
+                    <td>Houston, TX</td>
+                    <td>$73,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Workshop attendee who bought Retire Rich at the event; evaluating coaching now</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">11</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Marion Connell</strong></td>
+                    <td>68</td>
+                    <td>Female</td>
+                    <td>Albany, NY</td>
+                    <td>$47,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Finished 60% of Retire Rich; exploring coaching as the next step</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">10</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Gilbert Cruz</strong></td>
+                    <td>67</td>
+                    <td>Male</td>
+                    <td>Atlanta, GA</td>
+                    <td>$91,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>LP and RR multi-buyer; actively evaluating coaching as the deal execution partner</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Virginia Atkins</strong></td>
+                    <td>61</td>
+                    <td>Female</td>
+                    <td>Charlotte, NC</td>
+                    <td>$53,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Graduated from prospects to workshop; working through the funnel deliberately</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">9</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Leon Fischer</strong></td>
+                    <td>72</td>
+                    <td>Male</td>
+                    <td>Philadelphia, PA</td>
+                    <td>$41,000</td>
+                    <td><span class="awareness-badge awareness-product_aware">Product Aware</span></td>
+                    <td>Low — methodical pace; wants to understand everything before doing his first deal</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">8</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Constance Webb</strong></td>
+                    <td>64</td>
+                    <td>Female</td>
+                    <td>Springfield, IL</td>
+                    <td>$38,000</td>
+                    <td><span class="awareness-badge awareness-solution_aware">Solution Aware</span></td>
+                    <td>Retirement is 12 months away; needs a plan before the last paycheck</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Horace Langford</strong></td>
+                    <td>58</td>
+                    <td>Male</td>
+                    <td>Santa Barbara, CA</td>
+                    <td>$106,000</td>
+                    <td><span class="awareness-badge awareness-most_aware">Most Aware</span></td>
+                    <td>High income, no time — coaching is the fastest path; skipped workshop and RR</td>
+                    <td>Low</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Elaine Morris *(mismatch)*</strong></td>
+                    <td>74</td>
+                    <td>Female</td>
+                    <td>Naples, FL</td>
+                    <td>$23,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>LP product purchased 2 years ago; RR emails feel overwhelming</td>
+                    <td>High</td>
+                    <td><span class="weight-badge">7</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Dalton Pierce</strong></td>
+                    <td>49</td>
+                    <td>Male</td>
+                    <td>Nashville, TN</td>
+                    <td>$61,000</td>
+                    <td><span class="awareness-badge awareness-problem_aware">Problem Aware</span></td>
+                    <td>Medium — wants to have something for retirement but not panicking yet</td>
+                    <td>Medium</td>
+                    <td><span class="weight-badge">5</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Chloe Andrews</strong></td>
+                    <td>27</td>
+                    <td>Female</td>
+                    <td>Manhattan, NY</td>
+                    <td>$39,000</td>
+                    <td><span class="awareness-badge awareness-unaware">Unaware</span></td>
+                    <td>None — 40 years from retirement</td>
+                    <td>Very_High</td>
+                    <td><span class="weight-badge">2</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="source-files">
+            <strong>Source Files:</strong>
+            <ul>
+                <li>Coaching buyers with product order total_export_8e4d57da_enriched.csv</li>
+                <li>1-day workshop Ticket buyers_customer_entities_b217247b.csv</li>
+                <li>Lee Phillips product buyers - Lee Phillips product buyers_enriched.csv</li>
+                <li>Retire Rich buyers (no coaching) - Retire Rich buyers (no coaching)_enriched.csv</li>
+                <li>Prospects and ticket buyers - Prospects and ticket buyers_enriched.csv</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
